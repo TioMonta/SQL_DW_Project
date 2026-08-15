@@ -129,7 +129,7 @@ SQL-based analytics over the Gold layer, covering:
 ## Context
 
 This project formalises data engineering patterns I've applied in production:
-at Vestas I designed and owned end-to-end ETL pipelines processing millions
+I designed and owned end-to-end ETL pipelines processing millions
 of rows of SCADA turbine data into financial KPIs, built on the same Bronze →
 Silver → Gold separation implemented here. This repo is the explicit,
 documented version of that architectural thinking.
